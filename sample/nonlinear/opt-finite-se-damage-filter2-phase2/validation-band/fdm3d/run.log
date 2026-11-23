@@ -1,0 +1,674 @@
+dimension : 3
+number of node : 18
+number of element : 4
+total DOFs : 54
+check point at mesh generate           --->  ok
+check point at dirich at macro         --->  ok
+numeq : 42
+check point at neumann at macro        --->  ok
+check point at external force at macro --->  ok
+Internal-work objective over 0..10; reaction limit=80 over 0..6; upper constraints=3; lower limit=75 over 2..6; lower constraints=3
+Executable: ../../opt-finite-se-damage-filter2-phase2.out
+Configuration: "/Users/tsurugashunsuke/lab/ICARAT2/sample/nonlinear/opt-finite-se-damage-filter2-phase2/validation-band/fdm3d/input.toml"
+Mode: FDM verification (one optimization step)
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+============== optimization step ==============
+step no. 1
+beta=1 (interval), fixed numstep=5
+Gray-level indicator M_nd=60.2612 [%]
+---------- optimization 1, load step 1/5 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94655        1
+   1      2.94655        0.000316729
+   2      2.94655        5.80688e-11
+NR converged: load step 1/5, iterations=2
+---------- optimization 1, load step 2/5 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88634        1
+   1      2.88634        0.000318101
+   2      2.88634        5.8758e-11
+NR converged: load step 2/5, iterations=2
+---------- optimization 1, load step 3/5 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83486        1
+   1      2.83486        0.000313924
+   2      2.83486        6.10378e-11
+NR converged: load step 3/5, iterations=2
+---------- optimization 1, load step 4/5 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80323        1
+   1      2.80323        0.000302815
+   2      2.80323        6.43217e-11
+NR converged: load step 4/5, iterations=2
+---------- optimization 1, load step 5/5 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80653        1
+   1      2.80653        0.000288533
+   2      2.80653        8.93737e-11
+NR converged: load step 5/5, iterations=2
+DEBUG: Exporting step 1 Node[0] pos = 0x86b42bc20
+Optimization: df=inf dx=inf volume=0 max filtered tau=0.341644 max damage=0 max constrained reaction=21.7706 min lower-window reaction=6.89044
+Starting sensitivity analysis for optimization step 1
+Sensitivity: computing objective partial derivatives for 5 load steps.
+Sensitivity: backward load step 5/5
+Sensitivity: backward load step 4/5
+Sensitivity: backward load step 3/5
+Sensitivity: backward load step 2/5
+Sensitivity: backward load step 1/5
+Reaction adjoint: backward load step 3
+Reaction adjoint: backward load step 2
+Reaction adjoint: backward load step 1
+Sensitivity analysis completed.
+Derivative check damage/sigmoid: 0
+Derivative check forward damage law: 0
+Derivative check damage/sigmoid: 0
+Derivative check forward damage law: 0
+Derivative check damage/sigmoid: 1.03004e-10
+Derivative check forward damage law: 0
+Derivative check damage/sigmoid: 9.31921e-13
+Derivative check forward damage law: 0
+Derivative check damage/sigmoid: 6.91408e-11
+Derivative check forward damage law: 0
+Derivative check damage/sigmoid: 0
+Derivative check forward damage law: 0
+Derivative check filter normalization: 0
+Derivative check fixed-damage residual tangent: 6.22059e-10
+Derivative check energy-norm displacement: 2.60877e-10
+Derivative check residual damage: 3.48177e-11
+Derivative check residual design/gamma: 1.83916e-10
+Derivative check energy-norm design/gamma: 1.47116e-10
+Derivative check unchanged primal residual: 2.42139e-15
+Derivative check primal fixed-input tangent: 2.73626e-16
+Derivative check primal retained-damage unloading tangent: 3.14812e-16
+Derivative check fixed-damage residual tangent: 4.44825e-10
+Derivative check energy-norm displacement: 4.74239e-11
+Derivative check residual damage: 3.4016e-11
+Derivative check residual design/gamma: 1.06806e-10
+Derivative check energy-norm design/gamma: 9.94542e-11
+Derivative check unchanged primal residual: 1.89593e-15
+Derivative check primal fixed-input tangent: 3.84186e-16
+Derivative check primal retained-damage unloading tangent: 4.77553e-16
+Derivative check fixed-damage residual tangent: 3.24778e-10
+Derivative check energy-norm displacement: 6.47251e-10
+Derivative check residual damage: 3.58099e-11
+Derivative check residual design/gamma: 2.94996e-10
+Derivative check energy-norm design/gamma: 7.56221e-11
+Derivative check unchanged primal residual: 3.43361e-15
+Derivative check primal fixed-input tangent: 3.48834e-16
+Derivative check primal retained-damage unloading tangent: 4.12976e-16
+Derivative check trapezoidal work displacement: 7.58036e-09
+Derivative check trapezoidal work damage: 9.18408e-10
+Derivative check trapezoidal work design/gamma: 1.63929e-11
+Derivative check coupled adjoint residual: 3.83061e-16
+Sensitivity: computing objective partial derivatives for 5 load steps.
+Sensitivity: backward load step 5/5
+Sensitivity: backward load step 4/5
+Sensitivity: backward load step 3/5
+Sensitivity: backward load step 2/5
+Sensitivity: backward load step 1/5
+Derivative check coupled versus reduced full-history gradient: 7.5718e-17
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94655        1
+   1      2.94655        0.000316729
+   2      2.94655        5.80688e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88634        1
+   1      2.88634        0.000318101
+   2      2.88634        5.8758e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83486        1
+   1      2.83486        0.000313924
+   2      2.83486        6.10378e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80323        1
+   1      2.80323        0.000302815
+   2      2.80323        6.43217e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80653        1
+   1      2.80653        0.000288533
+   2      2.80653        8.93737e-11
+Full-path finite differences (negative trapezoidal work)
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94666        1
+   1      2.94666        0.000316729
+   2      2.94666        5.74868e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88645        1
+   1      2.88645        0.000318101
+   2      2.88645        5.91534e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83497        1
+   1      2.83497        0.000313924
+   2      2.83497        6.10194e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80334        1
+   1      2.80334        0.000302815
+   2      2.80334        6.4301e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80665        1
+   1      2.80665        0.000288533
+   2      2.80665        8.92493e-11
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94643        1
+   1      2.94643        0.000316729
+   2      2.94643        5.74466e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88622        1
+   1      2.88622        0.000318101
+   2      2.88622        5.91077e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83475        1
+   1      2.83475        0.000313924
+   2      2.83475        6.09496e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80311        1
+   1      2.80311        0.000302815
+   2      2.80311        6.41895e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80642        1
+   1      2.80642        0.000288533
+   2      2.80642        8.93494e-11
+element=0 h=1e-05 adjoint=-743.335761347 FD=-743.335761308 relative_error=5.24238884755e-11 volume_FD=1.33945054395 volume_adjoint=1.33945054397 central smooth-branches
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94655775344        1
+   1      2.94655775344        0.00031672913316
+   2      2.94655775344        5.74251383687e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88634757714        1
+   1      2.88634757714        0.000318101011317
+   2      2.88634757714        5.90756731218e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83487104001        1
+   1      2.83487104001        0.000313923659015
+   2      2.83487104001        6.08143373536e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80323750395        1
+   1      2.80323750395        0.000302815351647
+   2      2.80323750395        6.41387653001e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80654629173        1
+   1      2.80654629173        0.000288533114332
+   2      2.80654629173        8.92553596661e-11
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94653401549        1
+   1      2.94653401549        0.000316729113379
+   2      2.94653401549        5.73458570413e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88632432026        1
+   1      2.88632432026        0.000318100990702
+   2      2.88632432026        5.88201145995e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83484819262        1
+   1      2.83484819262        0.000313923637318
+   2      2.83484819262        6.07799459288e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80321490442        1
+   1      2.80321490442        0.000302815329523
+   2      2.80321490442        6.4162763443e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80652365622        1
+   1      2.80652365622        0.000288533092126
+   2      2.80652365622        8.91896458476e-11
+element=0 h=1e-06 adjoint=-743.335761347 FD=-743.335761328 relative_error=2.5658984481e-11 volume_FD=1.33945054392 volume_adjoint=1.33945054397 central smooth-branches
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94666456823        1
+   1      2.94666456823        0.000316729220681
+   2      2.94666456823        5.74505774558e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88645222789        1
+   1      2.88645222789        0.000318101103219
+   2      2.88645222789        5.90140040888e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83497384949        1
+   1      2.83497384949        0.000313923754878
+   2      2.83497384949        6.09898366212e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80333920005        1
+   1      2.80333920005        0.000302815450666
+   2      2.80333920005        6.42459071422e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.8066481522        1
+   1      2.8066481522        0.000288533217158
+   2      2.8066481522        8.92336153729e-11
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94642718869        1
+   1      2.94642718869        0.000316729022098
+   2      2.94642718869        5.73133845527e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88621965914        1
+   1      2.88621965914        0.000318100895744
+   2      2.88621965914        5.91602176688e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83474537558        1
+   1      2.83474537558        0.000313923539484
+   2      2.83474537558        6.08892497249e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80311320477        1
+   1      2.80311320477        0.000302815231442
+   2      2.80311320477        6.40095337718e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80642179714        1
+   1      2.80642179714        0.000288532996556
+   2      2.80642179714        8.93789730533e-11
+element=1 h=1e-05 adjoint=-743.335761347 FD=-743.33576131 relative_error=5.05121205431e-11 volume_FD=1.33945054394 volume_adjoint=1.33945054397 central smooth-branches
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94655775344        1
+   1      2.94655775344        0.000316729133003
+   2      2.94655775344        5.74141206019e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88634757714        1
+   1      2.88634757714        0.000318101011286
+   2      2.88634757714        5.91081193487e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83487104001        1
+   1      2.83487104001        0.00031392365876
+   2      2.83487104001        6.07931068583e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80323750395        1
+   1      2.80323750395        0.000302815351564
+   2      2.80323750395        6.41285057735e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80654629173        1
+   1      2.80654629173        0.000288533114335
+   2      2.80654629173        8.92099982574e-11
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94653401549        1
+   1      2.94653401549        0.000316729113065
+   2      2.94653401549        5.74445309124e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88632432026        1
+   1      2.88632432026        0.000318100990432
+   2      2.88632432026        5.9116989671e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83484819262        1
+   1      2.83484819262        0.000313923637403
+   2      2.83484819262        6.0856590081e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80321490442        1
+   1      2.80321490442        0.00030281532952
+   2      2.80321490442        6.40874099554e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80652365622        1
+   1      2.80652365622        0.000288533092175
+   2      2.80652365622        8.92178407603e-11
+element=1 h=1e-06 adjoint=-743.335761347 FD=-743.335761413 relative_error=8.90470914527e-11 volume_FD=1.33945054392 volume_adjoint=1.33945054397 central smooth-branches
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94666456823        1
+   1      2.94666456823        0.000316729220845
+   2      2.94666456823        5.73294770844e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88645222789        1
+   1      2.88645222789        0.000318101103033
+   2      2.88645222789        5.90592374713e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83497384949        1
+   1      2.83497384949        0.000313923754783
+   2      2.83497384949        6.09333209132e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80333920005        1
+   1      2.80333920005        0.000302815451
+   2      2.80333920005        6.42528123361e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.8066481522        1
+   1      2.8066481522        0.000288533217338
+   2      2.8066481522        8.93308801114e-11
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94642718868        1
+   1      2.94642718868        0.000316729021727
+   2      2.94642718868        5.75261627835e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88621965914        1
+   1      2.88621965914        0.000318100895626
+   2      2.88621965914        5.90020677695e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83474537558        1
+   1      2.83474537558        0.000313923539356
+   2      2.83474537558        6.08344473921e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80311320476        1
+   1      2.80311320476        0.000302815231456
+   2      2.80311320476        6.40180095234e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80642179714        1
+   1      2.80642179714        0.000288532996435
+   2      2.80642179714        8.92914042856e-11
+element=2 h=1e-05 adjoint=-743.335761347 FD=-743.335761308 relative_error=5.24240414169e-11 volume_FD=1.33945054394 volume_adjoint=1.33945054397 central smooth-branches
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94655775344        1
+   1      2.94655775344        0.000316729132902
+   2      2.94655775344        5.75846520452e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88634757713        1
+   1      2.88634757713        0.000318101011359
+   2      2.88634757713        5.91022858399e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83487104001        1
+   1      2.83487104001        0.000313923658771
+   2      2.83487104001        6.10108898764e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80323750395        1
+   1      2.80323750395        0.00030281535161
+   2      2.80323750395        6.39777421968e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80654629173        1
+   1      2.80654629173        0.000288533114467
+   2      2.80654629173        8.9372987804e-11
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94653401549        1
+   1      2.94653401549        0.000316729113022
+   2      2.94653401549        5.74425083086e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88632432026        1
+   1      2.88632432026        0.000318100990826
+   2      2.88632432026        5.86640243013e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83484819262        1
+   1      2.83484819262        0.000313923637349
+   2      2.83484819262        6.07695641017e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80321490442        1
+   1      2.80321490442        0.000302815329577
+   2      2.80321490442        6.41068216759e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80652365622        1
+   1      2.80652365622        0.000288533092103
+   2      2.80652365622        8.92904489635e-11
+element=2 h=1e-06 adjoint=-743.335761347 FD=-743.335761257 relative_error=1.2124753404e-10 volume_FD=1.33945054392 volume_adjoint=1.33945054397 central smooth-branches
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94666456823        1
+   1      2.94666456823        0.00031672922071
+   2      2.94666456823        5.74879085904e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88645222789        1
+   1      2.88645222789        0.000318101103036
+   2      2.88645222789        5.90464704682e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83497384949        1
+   1      2.83497384949        0.000313923755091
+   2      2.83497384949        6.07606664577e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80333920005        1
+   1      2.80333920005        0.000302815450916
+   2      2.80333920005        6.43112596232e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.8066481522        1
+   1      2.8066481522        0.00028853321729
+   2      2.8066481522        8.92403812592e-11
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94642718868        1
+   1      2.94642718868        0.000316729021939
+   2      2.94642718868        5.73196326142e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88621965914        1
+   1      2.88621965914        0.000318100895474
+   2      2.88621965914        5.90769458507e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83474537558        1
+   1      2.83474537558        0.000313923539337
+   2      2.83474537558        6.08427169903e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80311320476        1
+   1      2.80311320476        0.00030281523116
+   2      2.80311320476        6.43019908208e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80642179713        1
+   1      2.80642179713        0.000288532996592
+   2      2.80642179713        8.93293587004e-11
+element=3 h=1e-05 adjoint=-743.335761347 FD=-743.335761317 relative_error=4.0952822057e-11 volume_FD=1.33945054394 volume_adjoint=1.33945054397 central smooth-branches
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94655775344        1
+   1      2.94655775344        0.000316729132878
+   2      2.94655775344        5.74286758342e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88634757714        1
+   1      2.88634757714        0.000318101011376
+   2      2.88634757714        5.90515261615e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83487104001        1
+   1      2.83487104001        0.000313923658735
+   2      2.83487104001        6.08488981947e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80323750395        1
+   1      2.80323750395        0.000302815351539
+   2      2.80323750395        6.39931965186e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80654629173        1
+   1      2.80654629173        0.000288533114555
+   2      2.80654629173        8.93131602653e-11
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.94653401549        1
+   1      2.94653401549        0.000316729113322
+   2      2.94653401549        5.74195553278e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.88632432026        1
+   1      2.88632432026        0.000318100990438
+   2      2.88632432026        5.9102678641e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.83484819262        1
+   1      2.83484819262        0.000313923637344
+   2      2.83484819262        6.09016735154e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80321490442        1
+   1      2.80321490442        0.000302815329628
+   2      2.80321490442        6.40789363033e-11
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      2.80652365623        1
+   1      2.80652365623        0.000288533092037
+   2      2.80652365623        8.92670360969e-11
+element=3 h=1e-06 adjoint=-743.335761347 FD=-743.335761314 relative_error=4.47762049803e-11 volume_FD=1.33945054394 volume_adjoint=1.33945054397 central smooth-branches
+FDM verification completed; optimization was not run.

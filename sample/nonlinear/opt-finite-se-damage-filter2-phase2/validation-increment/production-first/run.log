@@ -1,0 +1,227 @@
+dimension : 2
+number of node : 1681
+number of element : 1600
+total DOFs : 3362
+check point at mesh generate           --->  ok
+check point at dirich at macro         --->  ok
+numeq : 3278
+check point at neumann at macro        --->  ok
+check point at external force at macro --->  ok
+Internal-work objective over 0..10; reaction limit=80 over 0..6; upper constraints=12; lower limit=75 over 2..6; lower constraints=9; increment pairs=9; increment limit=1
+Executable: ../../opt-finite-se-damage-filter2-phase2.out
+Configuration: "/Users/tsurugashunsuke/lab/ICARAT2/sample/nonlinear/opt-finite-se-damage-filter2-phase2/validation-increment/production-first/input.toml"
+Mode: MMA optimization
+Element class name is N6icarat20FiniteNeoHookedamageE
+Node class name is N6icarat4NodeE
+============== optimization step ==============
+step no. 1
+beta=1 (interval), fixed numstep=20
+Gray-level indicator M_nd=60.2612 [%]
+---------- optimization 1, load step 1/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.0533747        1
+   1      0.0533747        0.000620726
+   2      0.0533747        3.93142e-10
+NR converged: load step 1/20, iterations=2
+---------- optimization 1, load step 2/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.0553874        1
+   1      0.0553874        0.000660994
+   2      0.0553874        4.71926e-10
+NR converged: load step 2/20, iterations=2
+---------- optimization 1, load step 3/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.0574451        1
+   1      0.0574451        0.000700195
+   2      0.0574451        5.65578e-10
+NR converged: load step 3/20, iterations=2
+---------- optimization 1, load step 4/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.0595378        1
+   1      0.0595378        0.000737684
+   2      0.0595378        6.76664e-10
+NR converged: load step 4/20, iterations=2
+---------- optimization 1, load step 5/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.0616528        1
+   1      0.0616528        0.000772849
+   2      0.0616528        8.07864e-10
+NR converged: load step 5/20, iterations=2
+---------- optimization 1, load step 6/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.0637749        1
+   1      0.0637749        0.000805148
+   2      0.0637749        9.61797e-10
+NR converged: load step 6/20, iterations=2
+---------- optimization 1, load step 7/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.0658861        1
+   1      0.0658861        0.000834136
+   2      0.0658861        1.14078e-09
+NR converged: load step 7/20, iterations=2
+---------- optimization 1, load step 8/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.0679661        1
+   1      0.0679661        0.000859499
+   2      0.0679661        1.34679e-09
+NR converged: load step 8/20, iterations=2
+---------- optimization 1, load step 9/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.069993        1
+   1      0.069993        0.000881064
+   2      0.069993        1.57927e-09
+NR converged: load step 9/20, iterations=2
+---------- optimization 1, load step 10/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.0719443        1
+   1      0.0719443        0.00089881
+   2      0.0719443        1.83534e-09
+NR converged: load step 10/20, iterations=2
+---------- optimization 1, load step 11/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.0844857        1
+   1      0.0844857        0.000832242
+   2      0.0844857        2.29947e-09
+NR converged: load step 11/20, iterations=2
+---------- optimization 1, load step 12/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.25291        1
+   1      0.25291        0.00440231
+   2      0.25291        1.05924e-07
+   3      0.25291        1.34842e-12
+NR converged: load step 12/20, iterations=3
+---------- optimization 1, load step 13/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.315132        1
+   1      0.315132        0.00563168
+   2      0.315132        2.29717e-07
+   3      0.315132        1.06167e-12
+NR converged: load step 13/20, iterations=3
+---------- optimization 1, load step 14/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.393656        1
+   1      0.393656        0.00891884
+   2      0.393656        9.15785e-07
+   3      0.393656        9.82995e-13
+NR converged: load step 14/20, iterations=3
+---------- optimization 1, load step 15/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.411983        1
+   1      0.411983        0.0112719
+   2      0.411983        1.75935e-06
+   3      0.411983        9.93219e-13
+NR converged: load step 15/20, iterations=3
+---------- optimization 1, load step 16/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.408298        1
+   1      0.408298        0.0139374
+   2      0.408298        2.69215e-06
+   3      0.408298        1.10848e-12
+NR converged: load step 16/20, iterations=3
+---------- optimization 1, load step 17/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.393218        1
+   1      0.393218        0.0158749
+   2      0.393218        3.31864e-06
+   3      0.393218        1.23211e-12
+NR converged: load step 17/20, iterations=3
+---------- optimization 1, load step 18/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.35755        1
+   1      0.35755        0.0167306
+   2      0.35755        3.50127e-06
+   3      0.35755        1.44615e-12
+NR converged: load step 18/20, iterations=3
+---------- optimization 1, load step 19/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.326357        1
+   1      0.326357        0.0165982
+   2      0.326357        3.37178e-06
+   3      0.326357        1.68726e-12
+NR converged: load step 19/20, iterations=3
+---------- optimization 1, load step 20/20 ----------
+NR boundary predictor: scale=1
+------------ NR analysis ------------
+ iter  first norm       res
+   0      0.304769        1
+   1      0.304769        0.0153722
+   2      0.304769        2.61911e-06
+   3      0.304769        1.83474e-12
+NR converged: load step 20/20, iterations=3
+DEBUG: Exporting step 1 Node[0] pos = 0xbb22f0020
+Optimization: df=inf dx=inf volume=0 max filtered tau=1.2465 max damage=0.474554 max constrained reaction=38.2135 min lower-window reaction=11.9274
+Starting sensitivity analysis for optimization step 1
+Sensitivity: computing objective partial derivatives for 20 load steps.
+Sensitivity: backward load step 20/20
+Sensitivity: backward load step 19/20
+Sensitivity: backward load step 18/20
+Sensitivity: backward load step 17/20
+Sensitivity: backward load step 16/20
+Sensitivity: backward load step 15/20
+Sensitivity: backward load step 14/20
+Sensitivity: backward load step 13/20
+Sensitivity: backward load step 12/20
+Sensitivity: backward load step 11/20
+Sensitivity: backward load step 10/20
+Sensitivity: backward load step 9/20
+Sensitivity: backward load step 8/20
+Sensitivity: backward load step 7/20
+Sensitivity: backward load step 6/20
+Sensitivity: backward load step 5/20
+Sensitivity: backward load step 4/20
+Sensitivity: backward load step 3/20
+Sensitivity: backward load step 2/20
+Sensitivity: backward load step 1/20
+Reaction adjoint: backward load step 12
+Reaction adjoint: backward load step 11
+Reaction adjoint: backward load step 10
+Reaction adjoint: backward load step 9
+Reaction adjoint: backward load step 8
+Reaction adjoint: backward load step 7
+Reaction adjoint: backward load step 6
+Reaction adjoint: backward load step 5
+Reaction adjoint: backward load step 4
+Reaction adjoint: backward load step 3
+Reaction adjoint: backward load step 2
+Reaction adjoint: backward load step 1
+Sensitivity analysis completed.
+Completed requested optimization count: 1. No unevaluated final MMA update is applied.
+Computation time: 5 sec 
