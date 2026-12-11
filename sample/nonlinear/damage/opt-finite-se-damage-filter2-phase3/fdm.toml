@@ -1,0 +1,52 @@
+[mesh]
+dimension = 2
+division = [80, 50, 1]
+length = [40.0, 25.0, 0.5]
+type = "quad8"
+
+[boundary_condition]
+dirichlet = [
+  [[1, 1, 1, 0, 0, 0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [[0.0, 40.0], [0.0, 0.0], [0.0, 1.0]]],
+  [[1, 1, 0, 0, 0, 0], [0.0, -3.0, 0.0, 0.0, 0.0, 0.0], [[0.0, 40.0], [25.0, 25.0], [0.0, 1.0]]],
+]
+
+neumann = [
+  # [[0.0, 0.0, 0.0], [[0.0, 300.0], [200.0, 200.0], [0.0, 1.0]]],
+]
+
+[material]
+# Preserve the initial physical density of beta=1, designs_0=0.3.
+designs_0 = 0.35
+penalty = 3.0
+poisson = 0.37
+state = "plane_strain"
+type = "Elastic"
+young = [0.01, 1156.0] 
+
+[this_problem]
+# Fixed projection coefficient; no automatic continuation.
+
+fdm = true
+# Number of accepted/evaluated designs (initial design counts as step 1).
+optimization_steps = 75
+move_limit = 1.0
+# Retry a failed design update from the last accepted design and MMA history.
+design_retry_limit = 6
+move_shrink = 0.5
+min_move_limit = 0.01
+nr_max_iter = 300
+filterR = 0.5
+tauFilterR = 2.0
+# Fixed number of displacement/load increments; no automatic refinement.
+numstep = 50
+
+[load_displacement]
+direction = "Y"
+observation_point = [10.0, 0.0, 0.0]
+
+#反力接点
+reaction_range = [
+    [0.0, 0.0], [0.0, 5.0], [0.0, 0.25]
+    ]
+reaction_direction = "Y"
+
